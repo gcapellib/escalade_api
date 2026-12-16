@@ -1,0 +1,908 @@
+{
+  "source": "camptocamp.org — licence CC-BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), chaque voie garde son url d'origine",
+  "voies": [
+    {
+      "id_c2c": 1972610,
+      "nom": "Rex",
+      "secteur": "Mail d'Eygarry",
+      "departement": "Pyrénées-Atlantiques",
+      "massif": "Béarn - Balaïtous - Partacua",
+      "cotation_globale": "TD",
+      "cotation_max": "6c+",
+      "cotation_obligatoire": "6b+",
+      "equipement": "P2",
+      "hauteur_m": 90,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 42.95028,
+      "longitude": -0.665,
+      "url": "https://www.camptocamp.org/routes/1972610"
+    },
+    {
+      "id_c2c": 1970125,
+      "nom": "Voie des Thaïlandais",
+      "secteur": "Mont du Petit Valier",
+      "departement": "Ariège",
+      "massif": "Couserans - Aran N",
+      "cotation_globale": "TD-",
+      "cotation_max": "6a+",
+      "cotation_obligatoire": "6a+",
+      "equipement": "P2+",
+      "hauteur_m": 300,
+      "orientations": [
+        "NW"
+      ],
+      "latitude": 42.79538,
+      "longitude": 1.08014,
+      "url": "https://www.camptocamp.org/routes/1970125"
+    },
+    {
+      "id_c2c": 1968490,
+      "nom": "Directe de la grotte",
+      "secteur": "Presles - Chrysanthèmes",
+      "departement": "Isère",
+      "massif": "Vercors",
+      "cotation_globale": "TD-",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a",
+      "equipement": "P1",
+      "hauteur_m": 80,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 45.07417,
+      "longitude": 5.38194,
+      "url": "https://www.camptocamp.org/routes/1968490"
+    },
+    {
+      "id_c2c": 1967904,
+      "nom": "Ce dont sont fait les cauchemars ",
+      "secteur": "Rocher du Midi",
+      "departement": "Isère",
+      "massif": "Chartreuse",
+      "cotation_globale": null,
+      "cotation_max": "8b",
+      "cotation_obligatoire": "7b",
+      "equipement": "P1",
+      "hauteur_m": 90,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 45.3162,
+      "longitude": 5.86359,
+      "url": "https://www.camptocamp.org/routes/1967904"
+    },
+    {
+      "id_c2c": 1967098,
+      "nom": "Plombs sur plomb",
+      "secteur": "Presles - Dalles de Télébus",
+      "departement": "Isère",
+      "massif": "Vercors",
+      "cotation_globale": "ED",
+      "cotation_max": "7c",
+      "cotation_obligatoire": "6a",
+      "equipement": "P3",
+      "hauteur_m": 230,
+      "orientations": [],
+      "latitude": 45.07694,
+      "longitude": 5.39,
+      "url": "https://www.camptocamp.org/routes/1967098"
+    },
+    {
+      "id_c2c": 1966137,
+      "nom": "Satanta",
+      "secteur": "Roche Robert",
+      "departement": "Hautes-Alpes",
+      "massif": "Cerces - Thabor - Mont-Cenis",
+      "cotation_globale": "ED",
+      "cotation_max": "7b",
+      "cotation_obligatoire": "6c+",
+      "equipement": "P1",
+      "hauteur_m": 120,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 45.01804,
+      "longitude": 6.46612,
+      "url": "https://www.camptocamp.org/routes/1966137"
+    },
+    {
+      "id_c2c": 1966129,
+      "nom": "Plaisir d'Automne",
+      "secteur": "Falaise de Anquié",
+      "departement": "Hautes-Pyrénées",
+      "massif": "Béarn - Balaïtous - Partacua",
+      "cotation_globale": "TD+",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a",
+      "equipement": "P2",
+      "hauteur_m": 150,
+      "orientations": [
+        "S",
+        "SE",
+        "E"
+      ],
+      "latitude": 42.92852,
+      "longitude": -0.25244,
+      "url": "https://www.camptocamp.org/routes/1966129"
+    },
+    {
+      "id_c2c": 1965904,
+      "nom": "Antho (partie supérieure)",
+      "secteur": "Trou du Renard",
+      "departement": "Alpes-de-Haute-Provence",
+      "massif": "Préalpes de Digne",
+      "cotation_globale": "D+",
+      "cotation_max": "5c",
+      "cotation_obligatoire": "5b",
+      "equipement": "P1",
+      "hauteur_m": 180,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 43.75516,
+      "longitude": 6.32439,
+      "url": "https://www.camptocamp.org/routes/1965904"
+    },
+    {
+      "id_c2c": 1965796,
+      "nom": "La Miky",
+      "secteur": "Barre des Molières",
+      "departement": "Alpes-Maritimes",
+      "massif": "Pelat - Préalpes de Castellane - Estérel",
+      "cotation_globale": "TD+",
+      "cotation_max": "6c+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 180,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 43.87967,
+      "longitude": 6.95006,
+      "url": "https://www.camptocamp.org/routes/1965796"
+    },
+    {
+      "id_c2c": 1965134,
+      "nom": "Akim mieux mieux",
+      "secteur": "Belvédère du Pas de la Bau",
+      "departement": "Alpes-de-Haute-Provence",
+      "massif": "Préalpes de Digne",
+      "cotation_globale": "TD-",
+      "cotation_max": "6a",
+      "cotation_obligatoire": "5c",
+      "equipement": "P1",
+      "hauteur_m": 330,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 43.7599,
+      "longitude": 6.36961,
+      "url": "https://www.camptocamp.org/routes/1965134"
+    },
+    {
+      "id_c2c": 1962100,
+      "nom": "Put your foot in the straou",
+      "secteur": "Verdon - Escalès - Pas de la Bau",
+      "departement": "Alpes-de-Haute-Provence",
+      "massif": "Verdon",
+      "cotation_globale": "TD+",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 80,
+      "orientations": [
+        "E",
+        "SE"
+      ],
+      "latitude": 43.75982,
+      "longitude": 6.37034,
+      "url": "https://www.camptocamp.org/routes/1962100"
+    },
+    {
+      "id_c2c": 1961386,
+      "nom": "Larmes d'orage",
+      "secteur": "Grand Ratz",
+      "departement": "Isère",
+      "massif": null,
+      "cotation_globale": "TD",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 100,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.3272,
+      "longitude": 5.63572,
+      "url": "https://www.camptocamp.org/routes/1961386"
+    },
+    {
+      "id_c2c": 1961385,
+      "nom": "Le Colosse hait Rhodes",
+      "secteur": "Grand Ratz",
+      "departement": "Isère",
+      "massif": null,
+      "cotation_globale": "TD-",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a+",
+      "equipement": "P1",
+      "hauteur_m": 100,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.32737,
+      "longitude": 5.63572,
+      "url": "https://www.camptocamp.org/routes/1961385"
+    },
+    {
+      "id_c2c": 1961384,
+      "nom": "L’impossible sans sur-prise",
+      "secteur": "Grand Ratz",
+      "departement": "Isère",
+      "massif": null,
+      "cotation_globale": "TD-",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 80,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.32742,
+      "longitude": 5.63561,
+      "url": "https://www.camptocamp.org/routes/1961384"
+    },
+    {
+      "id_c2c": 1961383,
+      "nom": "Quel coup de foudre est-ce là maintenant ?",
+      "secteur": "Grand Ratz",
+      "departement": "Isère",
+      "massif": null,
+      "cotation_globale": "TD",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6b",
+      "equipement": "P3",
+      "hauteur_m": 80,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.32727,
+      "longitude": 5.63563,
+      "url": "https://www.camptocamp.org/routes/1961383"
+    },
+    {
+      "id_c2c": 1961121,
+      "nom": "Les Sottes Rayées",
+      "secteur": "Paroi Rouge de Belliou",
+      "departement": "Isère",
+      "massif": "Écrins",
+      "cotation_globale": "TD",
+      "cotation_max": "6b+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 115,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 44.93643,
+      "longitude": 6.22478,
+      "url": "https://www.camptocamp.org/routes/1961121"
+    },
+    {
+      "id_c2c": 1960710,
+      "nom": "Abracrackourcix",
+      "secteur": "Bavella - Contrefort de Punta Rossa",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "TD",
+      "cotation_max": "6b",
+      "cotation_obligatoire": "6b",
+      "equipement": "P4+",
+      "hauteur_m": 80,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 41.82083,
+      "longitude": 9.24278,
+      "url": "https://www.camptocamp.org/routes/1960710"
+    },
+    {
+      "id_c2c": 1960696,
+      "nom": "Sans rancune",
+      "secteur": "Les Deux Soeurs - Grande Soeur",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "ED-",
+      "cotation_max": "7a+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P3",
+      "hauteur_m": 100,
+      "orientations": [
+        "S",
+        "SE"
+      ],
+      "latitude": 41.81158,
+      "longitude": 9.26936,
+      "url": "https://www.camptocamp.org/routes/1960696"
+    },
+    {
+      "id_c2c": 1960492,
+      "nom": "Nelson Mandela Colonne",
+      "secteur": "Punta U Furnellu (A Taula)",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "TD+",
+      "cotation_max": "6b",
+      "cotation_obligatoire": "6b",
+      "equipement": "P4+",
+      "hauteur_m": 240,
+      "orientations": [
+        "SW"
+      ],
+      "latitude": 41.8287,
+      "longitude": 9.2277,
+      "url": "https://www.camptocamp.org/routes/1960492"
+    },
+    {
+      "id_c2c": 1958782,
+      "nom": "Pestel - Le Royaume d'Éole",
+      "secteur": "Archiane",
+      "departement": "Drôme",
+      "massif": "Vercors",
+      "cotation_globale": "ED",
+      "cotation_max": "7b+",
+      "cotation_obligatoire": "6c+",
+      "equipement": "P1",
+      "hauteur_m": 200,
+      "orientations": [
+        "SW",
+        "S"
+      ],
+      "latitude": 44.74618,
+      "longitude": 5.50582,
+      "url": "https://www.camptocamp.org/routes/1958782"
+    },
+    {
+      "id_c2c": 1958481,
+      "nom": "Pointe Olga - Buena Vida",
+      "secteur": "Aiguilles de Chabrières",
+      "departement": "Hautes-Alpes",
+      "massif": "Écrins",
+      "cotation_globale": "ED-",
+      "cotation_max": "7b",
+      "cotation_obligatoire": "6b+",
+      "equipement": "P1",
+      "hauteur_m": 100,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 44.57903,
+      "longitude": 6.33109,
+      "url": "https://www.camptocamp.org/routes/1958481"
+    },
+    {
+      "id_c2c": 1958436,
+      "nom": "Squalu di granitu ",
+      "secteur": "Bavella - Punta Rossa",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "TD",
+      "cotation_max": "6b+",
+      "cotation_obligatoire": "6a",
+      "equipement": "P1",
+      "hauteur_m": 205,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 41.82092,
+      "longitude": 9.24329,
+      "url": "https://www.camptocamp.org/routes/1958436"
+    },
+    {
+      "id_c2c": 1958093,
+      "nom": "Mortelles randonnées",
+      "secteur": "Sainte Victoire - Deux Aiguilles",
+      "departement": "Bouches-du-Rhône",
+      "massif": "Provence",
+      "cotation_globale": "D+",
+      "cotation_max": "5c+",
+      "cotation_obligatoire": "5c",
+      "equipement": "P1",
+      "hauteur_m": 90,
+      "orientations": [
+        "S"
+      ],
+      "latitude": 43.52707,
+      "longitude": 5.59037,
+      "url": "https://www.camptocamp.org/routes/1958093"
+    },
+    {
+      "id_c2c": 1957701,
+      "nom": "Injection fanatique de figatellu",
+      "secteur": "Punta Mathis",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "TD+",
+      "cotation_max": "6b+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P3+",
+      "hauteur_m": 350,
+      "orientations": [
+        "N",
+        "NE"
+      ],
+      "latitude": 41.82127,
+      "longitude": 9.23675,
+      "url": "https://www.camptocamp.org/routes/1957701"
+    },
+    {
+      "id_c2c": 1957615,
+      "nom": "NéoLactique ",
+      "secteur": "Rocher Pointu",
+      "departement": "Isère",
+      "massif": "Chartreuse",
+      "cotation_globale": "ED6",
+      "cotation_max": "8b+",
+      "cotation_obligatoire": "8b+",
+      "equipement": "P1",
+      "hauteur_m": 248,
+      "orientations": [],
+      "latitude": 45.32081,
+      "longitude": 5.86659,
+      "url": "https://www.camptocamp.org/routes/1957615"
+    },
+    {
+      "id_c2c": 1957296,
+      "nom": "Turbulences ",
+      "secteur": "Toit de Pratz",
+      "departement": "Haute-Savoie",
+      "massif": "Haut Giffre - Aiguilles Rouges - Fiz",
+      "cotation_globale": "ED-",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6b+",
+      "equipement": "P1",
+      "hauteur_m": 180,
+      "orientations": [
+        "W",
+        "SW"
+      ],
+      "latitude": 46.00448,
+      "longitude": 6.63725,
+      "url": "https://www.camptocamp.org/routes/1957296"
+    },
+    {
+      "id_c2c": 1957257,
+      "nom": "Sur le fil de l'épée",
+      "secteur": "Gorges du Blavet",
+      "departement": "Var",
+      "massif": "Pelat - Préalpes de Castellane - Estérel",
+      "cotation_globale": "TD+",
+      "cotation_max": "6b+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 90,
+      "orientations": [
+        "NE"
+      ],
+      "latitude": 43.51588,
+      "longitude": 6.656,
+      "url": "https://www.camptocamp.org/routes/1957257"
+    },
+    {
+      "id_c2c": 1956944,
+      "nom": "Angle d'attaque",
+      "secteur": "Falaise de Balme",
+      "departement": "Haute-Savoie",
+      "massif": "Haut Giffre - Aiguilles Rouges - Fiz",
+      "cotation_globale": "ED-",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6c",
+      "equipement": "P1",
+      "hauteur_m": 210,
+      "orientations": [
+        "SW"
+      ],
+      "latitude": 46.04308,
+      "longitude": 6.61375,
+      "url": "https://www.camptocamp.org/routes/1956944"
+    },
+    {
+      "id_c2c": 1956566,
+      "nom": "La Transféraudvierge",
+      "secteur": "Montagne de Faraut",
+      "departement": "Hautes-Alpes",
+      "massif": "Dévoluy",
+      "cotation_globale": "TD",
+      "cotation_max": "6a",
+      "cotation_obligatoire": "6a",
+      "equipement": "P3+",
+      "hauteur_m": 350,
+      "orientations": [
+        "NW",
+        "W"
+      ],
+      "latitude": 44.73075,
+      "longitude": 5.95201,
+      "url": "https://www.camptocamp.org/routes/1956566"
+    },
+    {
+      "id_c2c": 1956267,
+      "nom": "La Myrthe de Sisyphe",
+      "secteur": "Punta di A Muvra",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "ED-",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6b",
+      "equipement": "P3",
+      "hauteur_m": 250,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 41.82981,
+      "longitude": 9.25245,
+      "url": "https://www.camptocamp.org/routes/1956267"
+    },
+    {
+      "id_c2c": 1955019,
+      "nom": "Li sian bén",
+      "secteur": "Lauze Roberte",
+      "departement": "Alpes-de-Haute-Provence",
+      "massif": "Queyras S - Parpaillon - Ubaye - Orrenaye",
+      "cotation_globale": "D+",
+      "cotation_max": "5c",
+      "cotation_obligatoire": "5b",
+      "equipement": null,
+      "hauteur_m": 120,
+      "orientations": [],
+      "latitude": 44.54083,
+      "longitude": 6.78444,
+      "url": "https://www.camptocamp.org/routes/1955019"
+    },
+    {
+      "id_c2c": 1954589,
+      "nom": "L'alibi d'eau",
+      "secteur": "Dalle de Chantelouve",
+      "departement": "Isère",
+      "massif": "Taillefer - Armet",
+      "cotation_globale": "TD-",
+      "cotation_max": "6b",
+      "cotation_obligatoire": "5c+",
+      "equipement": "P1",
+      "hauteur_m": 150,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 44.97764,
+      "longitude": 5.95837,
+      "url": "https://www.camptocamp.org/routes/1954589"
+    },
+    {
+      "id_c2c": 1954341,
+      "nom": "JCVD",
+      "secteur": "Mont Margeriaz",
+      "departement": "Savoie",
+      "massif": "Bauges",
+      "cotation_globale": "TD+",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6b",
+      "equipement": "P3",
+      "hauteur_m": 150,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.63727,
+      "longitude": 6.03537,
+      "url": "https://www.camptocamp.org/routes/1954341"
+    },
+    {
+      "id_c2c": 1954220,
+      "nom": "Dans les traces de Simon",
+      "secteur": "La Rousse",
+      "departement": "Isère",
+      "massif": "Chartreuse",
+      "cotation_globale": "ED",
+      "cotation_max": "6c+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P2",
+      "hauteur_m": 200,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 45.41196,
+      "longitude": 5.92951,
+      "url": "https://www.camptocamp.org/routes/1954220"
+    },
+    {
+      "id_c2c": 1954204,
+      "nom": "Près des marmottes, loin des blaireaux",
+      "secteur": "Rocher de Tormery",
+      "departement": "Savoie",
+      "massif": "Bauges",
+      "cotation_globale": "D+",
+      "cotation_max": "6a",
+      "cotation_obligatoire": "5c",
+      "equipement": "P1",
+      "hauteur_m": 200,
+      "orientations": [
+        "SW"
+      ],
+      "latitude": 45.51693,
+      "longitude": 6.02944,
+      "url": "https://www.camptocamp.org/routes/1954204"
+    },
+    {
+      "id_c2c": 1954176,
+      "nom": "Donjons et Pitons",
+      "secteur": "Castell Vidre",
+      "departement": "Pyrénées-Orientales",
+      "massif": "Puigmal - Canigou - Albères",
+      "cotation_globale": "ED-",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 100,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 42.44621,
+      "longitude": 2.07344,
+      "url": "https://www.camptocamp.org/routes/1954176"
+    },
+    {
+      "id_c2c": 1954156,
+      "nom": "Gauloiserie",
+      "secteur": "Aiguille de Blaitière - Pilier Rouge",
+      "departement": "Haute-Savoie",
+      "massif": "Mont-Blanc",
+      "cotation_globale": "ED-",
+      "cotation_max": "7a",
+      "cotation_obligatoire": "6b+",
+      "equipement": null,
+      "hauteur_m": 180,
+      "orientations": [
+        "SW",
+        "W"
+      ],
+      "latitude": 45.90222,
+      "longitude": 6.90944,
+      "url": "https://www.camptocamp.org/routes/1954156"
+    },
+    {
+      "id_c2c": 1953978,
+      "nom": "Damoclès",
+      "secteur": "Petit Bargy",
+      "departement": "Haute-Savoie",
+      "massif": "Bornes - Aravis",
+      "cotation_globale": "ED+",
+      "cotation_max": "7b+",
+      "cotation_obligatoire": "7a+",
+      "equipement": "P2",
+      "hauteur_m": 220,
+      "orientations": [
+        "N"
+      ],
+      "latitude": 46.02234,
+      "longitude": 6.5129,
+      "url": "https://www.camptocamp.org/routes/1953978"
+    },
+    {
+      "id_c2c": 1952851,
+      "nom": "Falaise d'Arpire, Face E : Carpette Georgette",
+      "secteur": "Dent d'Arpire",
+      "departement": "Savoie",
+      "massif": "Beaufortain",
+      "cotation_globale": "TD",
+      "cotation_max": "6c+",
+      "cotation_obligatoire": "6b",
+      "equipement": "P1",
+      "hauteur_m": 80,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 45.68176,
+      "longitude": 6.69963,
+      "url": "https://www.camptocamp.org/routes/1952851"
+    },
+    {
+      "id_c2c": 1952381,
+      "nom": "Amicizia",
+      "secteur": "Crête des Terrasses",
+      "departement": "Corse-du-Sud",
+      "massif": "Corse",
+      "cotation_globale": "TD",
+      "cotation_max": "6b",
+      "cotation_obligatoire": "6a",
+      "equipement": "P1+",
+      "hauteur_m": 150,
+      "orientations": [
+        "NW",
+        "W"
+      ],
+      "latitude": 41.76683,
+      "longitude": 9.22751,
+      "url": "https://www.camptocamp.org/routes/1952381"
+    },
+    {
+      "id_c2c": 1952180,
+      "nom": "Triangle - Socarrats",
+      "secteur": "Pic des Coutchets",
+      "departement": "Pyrénées-Atlantiques",
+      "massif": "Béarn - Balaïtous - Partacua",
+      "cotation_globale": "TD-",
+      "cotation_max": "6a",
+      "cotation_obligatoire": null,
+      "equipement": "P1+",
+      "hauteur_m": 140,
+      "orientations": [
+        "NE"
+      ],
+      "latitude": 42.94422,
+      "longitude": -0.34939,
+      "url": "https://www.camptocamp.org/routes/1952180"
+    },
+    {
+      "id_c2c": 1951481,
+      "nom": "Brosse tes tickets!",
+      "secteur": "Verdon - Escalès - Carelle Aval",
+      "departement": "Alpes-de-Haute-Provence",
+      "massif": "Préalpes de Digne",
+      "cotation_globale": "TD+",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a+",
+      "equipement": "P1",
+      "hauteur_m": 200,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 43.7748,
+      "longitude": 6.38338,
+      "url": "https://www.camptocamp.org/routes/1951481"
+    },
+    {
+      "id_c2c": 1950555,
+      "nom": "Amandine s'illumine...",
+      "secteur": "Mailh de Garbies",
+      "departement": "Hautes-Pyrénées",
+      "massif": "Luchon - Posets - Maladeta - Aigüestortes",
+      "cotation_globale": "D",
+      "cotation_max": "5c+",
+      "cotation_obligatoire": "5b",
+      "equipement": "P1",
+      "hauteur_m": 155,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 42.91587,
+      "longitude": 0.56471,
+      "url": "https://www.camptocamp.org/routes/1950555"
+    },
+    {
+      "id_c2c": 1950552,
+      "nom": "Ding, dang, dong",
+      "secteur": "Tours Saint-Jacques - Tour N",
+      "departement": "Haute-Savoie",
+      "massif": "Bauges",
+      "cotation_globale": "TD+",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a+",
+      "equipement": "P1",
+      "hauteur_m": 100,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 45.7613,
+      "longitude": 6.07333,
+      "url": "https://www.camptocamp.org/routes/1950552"
+    },
+    {
+      "id_c2c": 1950418,
+      "nom": "Falaise d'Arpire, face Est : Neuva +",
+      "secteur": "Dent d'Arpire",
+      "departement": "Savoie",
+      "massif": "Beaufortain",
+      "cotation_globale": "D+",
+      "cotation_max": "6a",
+      "cotation_obligatoire": "5c",
+      "equipement": "P1",
+      "hauteur_m": 150,
+      "orientations": [
+        "E"
+      ],
+      "latitude": 45.69129,
+      "longitude": 6.69055,
+      "url": "https://www.camptocamp.org/routes/1950418"
+    },
+    {
+      "id_c2c": 1950325,
+      "nom": "Les Portes du Vachallah",
+      "secteur": "Petit Obiou",
+      "departement": "Isère",
+      "massif": "Dévoluy",
+      "cotation_globale": "TD+",
+      "cotation_max": "6b+",
+      "cotation_obligatoire": "6a",
+      "equipement": "P3",
+      "hauteur_m": 320,
+      "orientations": [
+        "N",
+        "NW"
+      ],
+      "latitude": 44.77469,
+      "longitude": 5.8479,
+      "url": "https://www.camptocamp.org/routes/1950325"
+    },
+    {
+      "id_c2c": 1950149,
+      "nom": "Scolopendria",
+      "secteur": "Roc des Bœufs",
+      "departement": "Haute-Savoie",
+      "massif": "Bauges",
+      "cotation_globale": "D+",
+      "cotation_max": "5c",
+      "cotation_obligatoire": "5c",
+      "equipement": "P3+",
+      "hauteur_m": 400,
+      "orientations": [],
+      "latitude": 45.75505,
+      "longitude": 6.16622,
+      "url": "https://www.camptocamp.org/routes/1950149"
+    },
+    {
+      "id_c2c": 1950006,
+      "nom": "La Taille et la Forme",
+      "secteur": "Rocher du Midi",
+      "departement": "Isère",
+      "massif": "Chartreuse",
+      "cotation_globale": "TD",
+      "cotation_max": "6b",
+      "cotation_obligatoire": "6a",
+      "equipement": "P2",
+      "hauteur_m": 130,
+      "orientations": [
+        "SE"
+      ],
+      "latitude": 45.31566,
+      "longitude": 5.8611,
+      "url": "https://www.camptocamp.org/routes/1950006"
+    },
+    {
+      "id_c2c": 1949858,
+      "nom": "Le Patou",
+      "secteur": "Pic des Coutchets",
+      "departement": "Pyrénées-Atlantiques",
+      "massif": "Béarn - Balaïtous - Partacua",
+      "cotation_globale": "TD-",
+      "cotation_max": "6a+",
+      "cotation_obligatoire": null,
+      "equipement": "P1+",
+      "hauteur_m": 300,
+      "orientations": [
+        "NE"
+      ],
+      "latitude": 42.94422,
+      "longitude": -0.34939,
+      "url": "https://www.camptocamp.org/routes/1949858"
+    },
+    {
+      "id_c2c": 1949393,
+      "nom": "Petit appétit",
+      "secteur": "Rocher de Plassa",
+      "departement": "Savoie",
+      "massif": "Vanoise",
+      "cotation_globale": "TD",
+      "cotation_max": "6c",
+      "cotation_obligatoire": "6a+",
+      "equipement": null,
+      "hauteur_m": 230,
+      "orientations": [
+        "W"
+      ],
+      "latitude": 45.37147,
+      "longitude": 6.68698,
+      "url": "https://www.camptocamp.org/routes/1949393"
+    }
+  ]
+}
