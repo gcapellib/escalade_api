@@ -1,4 +1,6 @@
 import requests
+import json
+from pathlib import Path
 
 ENTETES = {"User-Agent": "escalade-etl/0.1 (projet d'apprentissage)"}
 
@@ -16,9 +18,13 @@ reponse = requests.get(URL, params=params, timeout=30, headers=ENTETES)
 reponse.raise_for_status()
 donnees = reponse.json()
 
-print("Total :", donnees["total"])
-print("Voies reçues sur cette page :", len(donnees["documents"]))
-print(donnees["documents"][0]["locales"])
-print(donnees)
+DOSSIER_RAW = Path("data/raw")
+chemin = DOSSIER_RAW / "page_001.json"
+
+with open(chemin, "w", encoding="utf-8") as f:
+    json.dump(donnees, f, ensure_ascii=False, indent=2)
+
+print("Total chez Camptocamp :", donnees["total"])
+print("Sauvé :", chemin)
 
 
